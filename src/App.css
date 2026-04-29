@@ -124,6 +124,7 @@ body {
     width: 100%;
     max-width: 1300px;
     margin: 0 auto 50px;
+    padding-top: 10px;
     border-radius: 60px; 
     overflow: hidden;
     background: url("../src/assets/hero1.png") center/cover no-repeat;

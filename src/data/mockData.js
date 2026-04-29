@@ -2,10 +2,10 @@ export const postsData = [
     {
         id: 1,
         title: "The Future of React in 2026",
-        content: "React continues to dominate the web industry with its Virtual DOM and component-based architecture.",
+        content: "React continues to dominate **the web industry** with its Virtual DOM and component-based architecture.",
         date: "12 апреля 2026 г.",
         author: { name: "Alex Johnson", avatar: "../src/assets/speaker2.png", job: "Frontend Architect" },
-        tags: ["react", "js"],
+        tags: ["react js", "js"],
         comment: { user: "Dmitry", text: "Very interesting blog" }
     },
     {
@@ -50,7 +50,7 @@ export const postsData = [
         content: "How to structure large-scale React applications for readability.",
         date: "20 марта 2026 г.",
         author: { name: "Sarah Connor", avatar: "../src/assets/speaker1.jpg", job: "Tech Lead" },
-        tags: ["react", "web"],
+        tags: ["react js", "web"],
         comment: { user: "Alex", text: "Hi 0_0" }
     }
 ];

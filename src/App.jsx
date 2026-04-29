@@ -3,15 +3,21 @@ import Header from './components/layout/Header';
 import Footer from './components/layout/Footer';
 import PostList from './components/features/PostList';
 import './App.css';
+import { slugify } from './utils/blogUtils'; 
 
 function App() {
+
+    console.group('Инициализация BlogSpace');
+    console.log('Загрузка постов...');
+    console.table(postsData);
+    console.groupEnd();
 
     const urlParams = new URLSearchParams(window.location.search);
     const tagFilter = urlParams.get('tag');
     const searchQuery = urlParams.get('q');
 
     const filteredPosts = postsData.filter(post => {
-        const matchesTag = tagFilter ? post.tags.includes(tagFilter.toLowerCase()) : true;
+        const matchesTag = tagFilter ? post.tags.some(t => slugify(t) === tagFilter.toLowerCase()) : true;
         const matchesSearch = searchQuery ? 
             (post.title.toLowerCase().includes(searchQuery.toLowerCase()) || 
              post.content.toLowerCase().includes(searchQuery.toLowerCase())) : true;
